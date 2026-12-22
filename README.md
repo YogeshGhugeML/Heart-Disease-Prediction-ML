@@ -8,6 +8,15 @@ Heart disease is one of the major health concerns worldwide. This project explor
 
 A user-friendly web application called **HeartCare** was developed using Streamlit, allowing users to enter health parameters and receive a model-generated prediction.
 
+## 🚀 Live Demo
+
+**Try the HeartCare application here:**
+
+[Click here to open HeartCare – Heart Disease Prediction](https://heartcare-ml-app.streamlit.app/)
+
+Explore the application by entering patient health parameters and viewing the model's prediction.
+
+
 ## 🎯 Project Workflow
 
 1. **Exploratory Data Analysis (EDA)**
